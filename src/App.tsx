@@ -10,6 +10,7 @@ import RemediesPage from "./features/herbs/pages/RemediesPage";
 import RemedyDetailPage from "./features/herbs/pages/RemedyDetailPage";
 import JapaneseHerbDetailPage from "./features/japanese-herbs/JapaneseHerbDetailPage";
 import JapaneseHerbsPage from "./features/japanese-herbs/JapaneseHerbsPage";
+import MexicanHerbsPage from "./features/mexican-herbs/MexicanHerbsPage";
 import TrailMapPage from "./features/trail-map/TrailMapPage";
 import WellbeingCheckInPage from "./features/wellbeing/WellbeingCheckInPage";
 import HomePage from "./pages/HomePage";
@@ -24,6 +25,7 @@ export default function App() {
         <Route path="herbs/:herbId" element={<HerbDetailPage />} />
         <Route path="japanese-herbs" element={<JapaneseHerbsPage />} />
         <Route path="japanese-herbs/:herbId" element={<JapaneseHerbDetailPage />} />
+        <Route path="mexican-herbs" element={<MexicanHerbsPage />} />
         <Route path="remedies" element={<RemediesPage />} />
         <Route path="remedies/:remedyId" element={<RemedyDetailPage />} />
         <Route path="trail-map" element={<TrailMapPage />} />

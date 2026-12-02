@@ -24,7 +24,7 @@ const en = {
   layout: {
     skip: "Skip to content",
     mainNav: "Main",
-    nav: { herbs: "Herbs", japanese: "Japanese Herbs", remedies: "Remedies", trailMap: "Trail Map", checkIn: "Check-in" },
+    nav: { herbs: "Herbs", japanese: "Japanese Herbs", mexican: "Mexican Herbs", remedies: "Remedies", trailMap: "Trail Map", checkIn: "Check-in" },
     logIn: "Log in",
     signUp: "Sign up",
     footer: "Information here is educational, not medical advice.",
@@ -36,6 +36,7 @@ const en = {
     features: {
       herbs: { title: "Herb Search", text: "Look up herbs and teas by name or by what they're traditionally used for." },
       japanese: { title: "Japanese Herbs", text: "Shiso, wasabi, sansho, and more, with step-by-step ways to use each one." },
+      mexican: { title: "Mexican Herbs", text: "Herbs from Mexican cooking and home remedies." },
       remedies: { title: "Remedies", text: "Simple teas, syrups, and steams you can make with herbs from the catalog." },
       trailMap: { title: "Trail Map", text: "Find a trail near you and get directions to it." },
       checkIn: { title: "Well-being Check-in", text: "Take a moment to note how you're feeling today." },
@@ -49,6 +50,11 @@ const en = {
     herb: "We couldn't find that herb.",
     remedy: "We couldn't find that remedy.",
     cta: "Go to herb search",
+  },
+  mexican: {
+    title: "Mexican Herbs",
+    lead: "Herbs from Mexican cooking and home remedies, and how to use each one at home.",
+    empty: "No herbs here yet. Check back soon.",
   },
   japanese: {
     title: "Japanese Herbs",
@@ -431,7 +437,7 @@ const es: Messages = {
   layout: {
     skip: "Saltar al contenido",
     mainNav: "Principal",
-    nav: { herbs: "Hierbas", japanese: "Hierbas japonesas", remedies: "Remedios", trailMap: "Senderos", checkIn: "¿Cómo estás?" },
+    nav: { herbs: "Hierbas", japanese: "Hierbas japonesas", mexican: "Hierbas mexicanas", remedies: "Remedios", trailMap: "Senderos", checkIn: "¿Cómo estás?" },
     logIn: "Iniciar sesión",
     signUp: "Registrarse",
     footer: "Esta información es educativa, no es consejo médico.",
@@ -444,6 +450,10 @@ const es: Messages = {
       herbs: {
         title: "Buscador de hierbas",
         text: "Busca hierbas y tés por nombre o por sus usos tradicionales.",
+      },
+      mexican: {
+        title: "Hierbas mexicanas",
+        text: "Hierbas de la cocina mexicana y los remedios caseros.",
       },
       japanese: {
         title: "Hierbas japonesas",
@@ -465,6 +475,11 @@ const es: Messages = {
     herb: "No encontramos esa hierba.",
     remedy: "No encontramos ese remedio.",
     cta: "Ir al buscador de hierbas",
+  },
+  mexican: {
+    title: "Hierbas mexicanas",
+    lead: "Hierbas de la cocina mexicana y los remedios caseros, y cómo usar cada una en casa.",
+    empty: "Todavía no hay hierbas aquí. Vuelve pronto.",
   },
   japanese: {
     title: "Hierbas japonesas",
