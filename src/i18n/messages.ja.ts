@@ -49,7 +49,7 @@ export const ja: Messages = {
   layout: {
     skip: "本文へスキップ",
     mainNav: "メイン",
-    nav: { herbs: "ハーブ", japanese: "和ハーブ", remedies: "レシピ", trailMap: "トレイルマップ", checkIn: "チェックイン" },
+    nav: { herbs: "ハーブ", japanese: "和ハーブ", mexican: "メキシコのハーブ", remedies: "レシピ", trailMap: "トレイルマップ", checkIn: "チェックイン" },
     logIn: "ログイン",
     signUp: "新規登録",
     footer: "掲載情報は教育目的であり、医学的なアドバイスではありません。",
@@ -60,6 +60,7 @@ export const ja: Messages = {
     heroAlt: "オレンジ色の背景に描かれたミント、ローズマリー、セージ、カモミールのイラスト",
     features: {
       herbs: { title: "ハーブ検索", text: "名前や伝統的な使い道からハーブやお茶を探せます。" },
+      mexican: { title: "メキシコのハーブ", text: "メキシコ料理と家庭の民間療法で使われるハーブ。" },
       japanese: { title: "和ハーブ", text: "シソ、ワサビ、山椒など。それぞれの使い方を手順つきで紹介します。" },
       remedies: { title: "レシピ", text: "カタログのハーブで作れる、シンプルなお茶、シロップ、スチーム。" },
       trailMap: { title: "トレイルマップ", text: "近くのトレイルを見つけて、行き方を調べましょう。" },
@@ -74,6 +75,11 @@ export const ja: Messages = {
     herb: "ハーブが見つかりませんでした。",
     remedy: "レシピが見つかりませんでした。",
     cta: "ハーブ検索へ",
+  },
+  mexican: {
+    title: "メキシコのハーブ",
+    lead: "メキシコ料理と家庭の民間療法で使われるハーブと、家庭での使い方。",
+    empty: "まだハーブはありません。また見に来てください。",
   },
   japanese: {
     title: "和ハーブ",

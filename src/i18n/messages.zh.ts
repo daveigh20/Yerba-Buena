@@ -47,7 +47,7 @@ export const zh: Messages = {
   layout: {
     skip: "跳到正文",
     mainNav: "主导航",
-    nav: { herbs: "草本", japanese: "日本草本", remedies: "配方", trailMap: "步道地图", checkIn: "心情打卡" },
+    nav: { herbs: "草本", japanese: "日本草本", mexican: "墨西哥草本", remedies: "配方", trailMap: "步道地图", checkIn: "心情打卡" },
     logIn: "登录",
     signUp: "注册",
     footer: "本站信息仅供参考学习，不构成医疗建议。",
@@ -58,6 +58,7 @@ export const zh: Messages = {
     heroAlt: "橙色背景上的薄荷、迷迭香、鼠尾草和洋甘菊插画",
     features: {
       herbs: { title: "草本搜索", text: "按名称或传统用途查找草本和茶。" },
+      mexican: { title: "墨西哥草本", text: "墨西哥料理和家庭偏方中使用的草本。" },
       japanese: { title: "日本草本", text: "紫苏、山葵、山椒等，附有每种草本的分步用法。" },
       remedies: { title: "配方", text: "用目录中的草本就能做的简单茶饮、糖浆和蒸汽疗法。" },
       trailMap: { title: "步道地图", text: "找到你附近的步道，并获取前往路线。" },
@@ -72,6 +73,11 @@ export const zh: Messages = {
     herb: "找不到该草本。",
     remedy: "找不到该配方。",
     cta: "前往草本搜索",
+  },
+  mexican: {
+    title: "墨西哥草本",
+    lead: "墨西哥料理和家庭偏方中使用的草本，以及在家中的用法。",
+    empty: "这里还没有草本，敬请期待。",
   },
   japanese: {
     title: "日本草本",
