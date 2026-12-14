@@ -1443,3 +1443,29 @@ mark {
 .jp-photo figcaption a {
   color: inherit;
 }
+
+/* Mexican herbs: one card per herb, with all of its information */
+.mx-herb {
+  margin-top: 24px;
+}
+
+.mx-herb > header {
+  margin-bottom: 4px;
+}
+
+.mx-herb > header h2 {
+  font-size: 1.6rem;
+}
+
+.mx-herb__title {
+  font-size: 1.1rem;
+  margin: 20px 0 8px;
+}
+
+.mx-herb ul {
+  margin: 8px 0 0;
+}
+
+.mx-herb .caution {
+  margin-top: 24px;
+}

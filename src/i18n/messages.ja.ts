@@ -80,6 +80,11 @@ export const ja: Messages = {
     title: "メキシコのハーブ",
     lead: "メキシコ料理と家庭の民間療法で使われるハーブと、家庭での使い方。",
     empty: "まだハーブはありません。また見に来てください。",
+    whatItIs: "どんなハーブ？",
+    benefits: "効果",
+    familyUses: "わが家での使い方",
+    cautions: "注意点",
+    disclaimer: "家庭と家族の伝統に基づく一般的な情報であり、医学的なアドバイスではありません。",
   },
   japanese: {
     title: "和ハーブ",

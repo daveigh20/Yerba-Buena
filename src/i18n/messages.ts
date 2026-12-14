@@ -55,6 +55,11 @@ const en = {
     title: "Mexican Herbs",
     lead: "Herbs from Mexican cooking and home remedies, and how to use each one at home.",
     empty: "No herbs here yet. Check back soon.",
+    whatItIs: "What it is",
+    benefits: "Benefits",
+    familyUses: "How my family and I use this herb",
+    cautions: "Cautions",
+    disclaimer: "This is general information from home and family tradition, not medical advice.",
   },
   japanese: {
     title: "Japanese Herbs",
@@ -480,6 +485,11 @@ const es: Messages = {
     title: "Hierbas mexicanas",
     lead: "Hierbas de la cocina mexicana y los remedios caseros, y cómo usar cada una en casa.",
     empty: "Todavía no hay hierbas aquí. Vuelve pronto.",
+    whatItIs: "Qué es",
+    benefits: "Beneficios",
+    familyUses: "Cómo usamos esta hierba en mi familia",
+    cautions: "Precauciones",
+    disclaimer: "Esta es información general de la tradición familiar y casera, no es consejo médico.",
   },
   japanese: {
     title: "Hierbas japonesas",

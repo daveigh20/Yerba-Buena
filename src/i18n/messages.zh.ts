@@ -78,6 +78,11 @@ export const zh: Messages = {
     title: "墨西哥草本",
     lead: "墨西哥料理和家庭偏方中使用的草本，以及在家中的用法。",
     empty: "这里还没有草本，敬请期待。",
+    whatItIs: "这是什么",
+    benefits: "功效",
+    familyUses: "我们家怎么用这种草本",
+    cautions: "注意事项",
+    disclaimer: "以上是来自家庭传统的一般信息，不构成医疗建议。",
   },
   japanese: {
     title: "日本草本",
