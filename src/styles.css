@@ -1462,8 +1462,8 @@ mark {
   margin: 20px 0 8px;
 }
 
-.mx-herb ul {
-  margin: 8px 0 0;
+.mx-herb p + p {
+  margin-top: 8px;
 }
 
 .mx-herb .caution {

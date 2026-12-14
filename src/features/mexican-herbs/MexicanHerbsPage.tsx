@@ -32,25 +32,18 @@ export default function MexicanHerbsPage() {
 
             <h3 className="mx-herb__title">{t.mexican.benefits}</h3>
             <p>{herb.benefitsIntro}</p>
-            <ul>
-              {herb.benefits.map((b) => (
-                <li key={b}>{b}</li>
-              ))}
-            </ul>
+            {herb.benefits.map((b) => (
+              <p key={b}>{b}</p>
+            ))}
 
             <h3 className="mx-herb__title">{t.mexican.familyUses}</h3>
-            <ul>
-              {herb.familyUses.map((u) => (
-                <li key={u}>{u}</li>
-              ))}
-            </ul>
+            {/* Japanese and Chinese sentences run together without spaces. */}
+            <p>{herb.familyUses.join(/[。！？]$/.test(herb.familyUses[0] ?? "") ? "" : " ")}</p>
 
             <CautionBox title={t.mexican.cautions}>
-              <ul>
-                {herb.cautions.map((c) => (
-                  <li key={c}>{c}</li>
-                ))}
-              </ul>
+              {herb.cautions.map((c) => (
+                <p key={c}>{c}</p>
+              ))}
             </CautionBox>
           </section>
         ))
