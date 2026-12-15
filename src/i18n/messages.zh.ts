@@ -81,6 +81,7 @@ export const zh: Messages = {
     whatItIs: "这是什么",
     benefits: "功效",
     familyUses: "我们家怎么用这种草本",
+    howToUse: "用法",
     cautions: "注意事项",
     disclaimer: "以上是来自家庭传统的一般信息，不构成医疗建议。",
   },

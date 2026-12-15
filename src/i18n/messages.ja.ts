@@ -83,6 +83,7 @@ export const ja: Messages = {
     whatItIs: "どんなハーブ？",
     benefits: "効果",
     familyUses: "わが家での使い方",
+    howToUse: "使い方",
     cautions: "注意点",
     disclaimer: "家庭と家族の伝統に基づく一般的な情報であり、医学的なアドバイスではありません。",
   },
