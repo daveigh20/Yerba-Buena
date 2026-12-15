@@ -86,6 +86,10 @@ export const ja: Messages = {
     howToUse: "使い方",
     cautions: "注意点",
     disclaimer: "家庭と家族の伝統に基づく一般的な情報であり、医学的なアドバイスではありません。",
+    searchLabel: "メキシコのハーブを検索",
+    searchPlaceholder: "名前、料理、使い方で検索…",
+    suggestions: ["お茶", "スープ", "豆", "消化"],
+    noMatchHint: "ハーブ名（「エパソテ」など）、料理（「豆」など）、使い方（「お茶」など）で試してみてください。",
   },
   japanese: {
     title: "和ハーブ",

@@ -61,6 +61,10 @@ const en = {
     howToUse: "How to use it",
     cautions: "Cautions",
     disclaimer: "This is general information from home and family tradition, not medical advice.",
+    searchLabel: "Search Mexican herbs",
+    searchPlaceholder: "Search by name, dish, or use…",
+    suggestions: ["Tea", "Soup", "Beans", "Digestion"],
+    noMatchHint: "Try an herb name (like “epazote”), a dish (like “beans”), or a use (like “tea”).",
   },
   japanese: {
     title: "Japanese Herbs",
@@ -492,6 +496,10 @@ const es: Messages = {
     howToUse: "Cómo usarla",
     cautions: "Precauciones",
     disclaimer: "Esta es información general de la tradición familiar y casera, no es consejo médico.",
+    searchLabel: "Buscar hierbas mexicanas",
+    searchPlaceholder: "Busca por nombre, platillo o uso…",
+    suggestions: ["Té", "Sopa", "Frijoles", "Digestión"],
+    noMatchHint: "Prueba con el nombre de una hierba (como “epazote”), un platillo (como “frijoles”) o un uso (como “té”).",
   },
   japanese: {
     title: "Hierbas japonesas",

@@ -84,6 +84,10 @@ export const zh: Messages = {
     howToUse: "用法",
     cautions: "注意事项",
     disclaimer: "以上是来自家庭传统的一般信息，不构成医疗建议。",
+    searchLabel: "搜索墨西哥草本",
+    searchPlaceholder: "按名称、菜肴或用法搜索…",
+    suggestions: ["茶", "汤", "豆", "消化"],
+    noMatchHint: "试试草本名称（如“土荆芥”）、菜肴（如“豆”）或用法（如“茶”）。",
   },
   japanese: {
     title: "日本草本",
