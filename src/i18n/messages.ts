@@ -32,7 +32,7 @@ const en = {
   home: {
     lead: "Herbs, remedies, and small habits for everyday well-being.",
     cta: "Search herbs",
-    heroAlt: "Illustration of mint, rosemary, sage and chamomile on an orange background",
+    heroAlt: "Bright green ferns growing thickly over a shaded hillside",
     features: {
       herbs: { title: "Herb Search", text: "Look up herbs and teas by name or by what they're traditionally used for." },
       japanese: { title: "Japanese Herbs", text: "Shiso, wasabi, sansho, and more, with step-by-step ways to use each one." },
@@ -55,6 +55,16 @@ const en = {
     title: "Mexican Herbs",
     lead: "Herbs from Mexican cooking and home remedies, and how to use each one at home.",
     empty: "No herbs here yet. Check back soon.",
+    whatItIs: "What it is",
+    benefits: "Benefits",
+    familyUses: "How my family and I use this herb",
+    howToUse: "How to use it",
+    cautions: "Cautions",
+    disclaimer: "This is general information from home and family tradition, not medical advice.",
+    searchLabel: "Search Mexican herbs",
+    searchPlaceholder: "Search by name, dish, or use…",
+    suggestions: ["Tea", "Soup", "Beans", "Digestion"],
+    noMatchHint: "Try an herb name (like “epazote”), a dish (like “beans”), or a use (like “tea”).",
   },
   japanese: {
     title: "Japanese Herbs",
@@ -445,7 +455,7 @@ const es: Messages = {
   home: {
     lead: "Hierbas, remedios y pequeños hábitos para tu bienestar diario.",
     cta: "Buscar hierbas",
-    heroAlt: "Ilustración de menta, romero, salvia y manzanilla sobre un fondo naranja",
+    heroAlt: "Helechos verdes y brillantes que cubren una ladera sombreada",
     features: {
       herbs: {
         title: "Buscador de hierbas",
@@ -480,6 +490,16 @@ const es: Messages = {
     title: "Hierbas mexicanas",
     lead: "Hierbas de la cocina mexicana y los remedios caseros, y cómo usar cada una en casa.",
     empty: "Todavía no hay hierbas aquí. Vuelve pronto.",
+    whatItIs: "Qué es",
+    benefits: "Beneficios",
+    familyUses: "Cómo usamos esta hierba en mi familia",
+    howToUse: "Cómo usarla",
+    cautions: "Precauciones",
+    disclaimer: "Esta es información general de la tradición familiar y casera, no es consejo médico.",
+    searchLabel: "Buscar hierbas mexicanas",
+    searchPlaceholder: "Busca por nombre, platillo o uso…",
+    suggestions: ["Té", "Sopa", "Frijoles", "Digestión"],
+    noMatchHint: "Prueba con el nombre de una hierba (como “epazote”), un platillo (como “frijoles”) o un uso (como “té”).",
   },
   japanese: {
     title: "Hierbas japonesas",

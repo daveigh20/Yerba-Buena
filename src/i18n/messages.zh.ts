@@ -55,7 +55,7 @@ export const zh: Messages = {
   home: {
     lead: "草本、配方和日常小习惯，让每天都更健康。",
     cta: "搜索草本",
-    heroAlt: "橙色背景上的薄荷、迷迭香、鼠尾草和洋甘菊插画",
+    heroAlt: "阴凉山坡上茂密生长的翠绿蕨类植物",
     features: {
       herbs: { title: "草本搜索", text: "按名称或传统用途查找草本和茶。" },
       mexican: { title: "墨西哥草本", text: "墨西哥料理和家庭偏方中使用的草本。" },
@@ -78,6 +78,16 @@ export const zh: Messages = {
     title: "墨西哥草本",
     lead: "墨西哥料理和家庭偏方中使用的草本，以及在家中的用法。",
     empty: "这里还没有草本，敬请期待。",
+    whatItIs: "这是什么",
+    benefits: "功效",
+    familyUses: "我们家怎么用这种草本",
+    howToUse: "用法",
+    cautions: "注意事项",
+    disclaimer: "以上是来自家庭传统的一般信息，不构成医疗建议。",
+    searchLabel: "搜索墨西哥草本",
+    searchPlaceholder: "按名称、菜肴或用法搜索…",
+    suggestions: ["茶", "汤", "豆", "消化"],
+    noMatchHint: "试试草本名称（如“土荆芥”）、菜肴（如“豆”）或用法（如“茶”）。",
   },
   japanese: {
     title: "日本草本",

@@ -57,7 +57,7 @@ export const ja: Messages = {
   home: {
     lead: "毎日のウェルビーイングのためのハーブ、レシピ、小さな習慣。",
     cta: "ハーブを探す",
-    heroAlt: "オレンジ色の背景に描かれたミント、ローズマリー、セージ、カモミールのイラスト",
+    heroAlt: "日陰の斜面にびっしりと茂る明るい緑色のシダ",
     features: {
       herbs: { title: "ハーブ検索", text: "名前や伝統的な使い道からハーブやお茶を探せます。" },
       mexican: { title: "メキシコのハーブ", text: "メキシコ料理と家庭の民間療法で使われるハーブ。" },
@@ -80,6 +80,16 @@ export const ja: Messages = {
     title: "メキシコのハーブ",
     lead: "メキシコ料理と家庭の民間療法で使われるハーブと、家庭での使い方。",
     empty: "まだハーブはありません。また見に来てください。",
+    whatItIs: "どんなハーブ？",
+    benefits: "効果",
+    familyUses: "わが家での使い方",
+    howToUse: "使い方",
+    cautions: "注意点",
+    disclaimer: "家庭と家族の伝統に基づく一般的な情報であり、医学的なアドバイスではありません。",
+    searchLabel: "メキシコのハーブを検索",
+    searchPlaceholder: "名前、料理、使い方で検索…",
+    suggestions: ["お茶", "スープ", "豆", "消化"],
+    noMatchHint: "ハーブ名（「エパソテ」など）、料理（「豆」など）、使い方（「お茶」など）で試してみてください。",
   },
   japanese: {
     title: "和ハーブ",
