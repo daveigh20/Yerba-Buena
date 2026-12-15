@@ -55,7 +55,7 @@ export const zh: Messages = {
   home: {
     lead: "草本、配方和日常小习惯，让每天都更健康。",
     cta: "搜索草本",
-    heroAlt: "橙色背景上的薄荷、迷迭香、鼠尾草和洋甘菊插画",
+    heroAlt: "阴凉山坡上茂密生长的翠绿蕨类植物",
     features: {
       herbs: { title: "草本搜索", text: "按名称或传统用途查找草本和茶。" },
       mexican: { title: "墨西哥草本", text: "墨西哥料理和家庭偏方中使用的草本。" },

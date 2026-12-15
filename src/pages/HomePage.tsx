@@ -1,7 +1,6 @@
 import { Link } from "react-router-dom";
 import { useDocumentTitle } from "../hooks/useDocumentTitle";
 import { useT } from "../i18n/LanguageContext";
-import herbsHero from "../assets/herbs-hero.svg";
 
 const FEATURES = [
   { to: "/herbs", key: "herbs" },
@@ -25,7 +24,7 @@ export default function HomePage() {
             {t.home.cta}
           </Link>
         </div>
-        <img className="hero__image" src={herbsHero} alt={t.home.heroAlt} width={600} height={450} />
+        <img className="hero__image" src="/images/home/ferns.jpg" alt={t.home.heroAlt} width={600} height={800} />
       </section>
 
       <ul className="card-grid">

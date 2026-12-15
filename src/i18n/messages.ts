@@ -32,7 +32,7 @@ const en = {
   home: {
     lead: "Herbs, remedies, and small habits for everyday well-being.",
     cta: "Search herbs",
-    heroAlt: "Illustration of mint, rosemary, sage and chamomile on an orange background",
+    heroAlt: "Bright green ferns growing thickly over a shaded hillside",
     features: {
       herbs: { title: "Herb Search", text: "Look up herbs and teas by name or by what they're traditionally used for." },
       japanese: { title: "Japanese Herbs", text: "Shiso, wasabi, sansho, and more, with step-by-step ways to use each one." },
@@ -455,7 +455,7 @@ const es: Messages = {
   home: {
     lead: "Hierbas, remedios y pequeños hábitos para tu bienestar diario.",
     cta: "Buscar hierbas",
-    heroAlt: "Ilustración de menta, romero, salvia y manzanilla sobre un fondo naranja",
+    heroAlt: "Helechos verdes y brillantes que cubren una ladera sombreada",
     features: {
       herbs: {
         title: "Buscador de hierbas",
